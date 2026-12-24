@@ -1,0 +1,54 @@
+{
+  "name": "magpie-keenable-search",
+  "version": "0.1.0",
+  "description": "Keenable web search and clean Markdown page reader plugin for Magpie (keyless public mode and multi-key rotation/failover).",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/index.test.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "keenable",
+    "web-search",
+    "web-fetch",
+    "markdown",
+    "search"
+  ],
+  "license": "MIT",
+  "author": "proletarian1966",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://github.com/proletarian1966/magpie-keenable-search#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/proletarian1966/magpie-keenable-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/proletarian1966/magpie-keenable-search/issues"
+  },
+  "magpie": {
+    "name": "Keenable Search",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBiNjNmNiIvPjxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBlYTVlOSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSJ1cmwoI2cpIi8+PGNpcmNsZSBjeD0iMjgiIGN5PSIyOCIgcj0iMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI1Ii8+PGxpbmUgeDE9IjM4LjUiIHkxPSIzOC41IiB4Mj0iNTAiIHkyPSI1MCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjUuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI0IDIxdjE0TTMyIDIxbC03IDcgNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMy4yIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4=",
+    "summary": {
+      "en": "Keenable web search and clean Markdown page reader for Magpie. Works keyless via public tier or with multi-key rotation and automatic failover.",
+      "zh": "为 Magpie 提供 Keenable 联网搜索与 Markdown 正文抓取能力。支持零密钥免费公开模式，也支持多密钥轮询与自动故障转移。"
+    },
+    "options": {
+      "mode": "pro",
+      "maxChars": 50000,
+      "title": "Magpie"
+    }
+  }
+}
