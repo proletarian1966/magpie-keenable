@@ -1,6 +1,6 @@
 English | [简体中文](README.zh-CN.md)
 
-# magpie-keenable-search
+# magpie-keenable
 
 [Keenable](https://keenable.ai) web search (`POST /v1/search`) and clean Markdown page reader (`POST /v1/fetch`) plugin for [Magpie](https://usemagpie.ai).
 
@@ -13,11 +13,11 @@ English | [简体中文](README.zh-CN.md)
 
 ## Install
 
-- **One-click install**: [Install in Magpie](https://usemagpie.ai/p/github/proletarian1966/magpie-keenable-search)
+- **One-click install**: [Install in Magpie](https://usemagpie.ai/p/github/proletarian1966/magpie-keenable)
 - **CLI**:
 
 ```bash
-magpie plugin add github:proletarian1966/magpie-keenable-search
+magpie plugin add github:proletarian1966/magpie-keenable
 ```
 
 ## Quickstart
@@ -48,10 +48,10 @@ In the Magpie UI, open **Settings → Search → Read pages with** and select **
 
 ## Plugin Options
 
-Configure via the Magpie UI (**Plugins → Keenable Search → Options**) or CLI:
+Configure via the Magpie UI (**Plugins → Keenable → Options**) or CLI:
 
 ```bash
-magpie plugin options magpie-keenable-search '{"mode":"pro","maxChars":50000,"title":"Magpie"}'
+magpie plugin options magpie-keenable '{"mode":"pro","maxChars":50000,"title":"Magpie"}'
 ```
 
 | Option | Type | Default | Description |

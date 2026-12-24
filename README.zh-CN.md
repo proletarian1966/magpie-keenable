@@ -1,6 +1,6 @@
 [English](README.md) | 简体中文
 
-# magpie-keenable-search
+# magpie-keenable
 
 为 [Magpie](https://usemagpie.ai) 提供 [Keenable](https://keenable.ai) 联网搜索（`POST /v1/search`）与 Markdown 网页正文抓取（`POST /v1/fetch`）能力的社区插件。
 
@@ -13,11 +13,11 @@
 
 ## 安装
 
-- **一键安装**：[在 Magpie 中安装](https://usemagpie.ai/p/github/proletarian1966/magpie-keenable-search)
+- **一键安装**：[在 Magpie 中安装](https://usemagpie.ai/p/github/proletarian1966/magpie-keenable)
 - **命令行安装**：
 
 ```bash
-magpie plugin add github:proletarian1966/magpie-keenable-search
+magpie plugin add github:proletarian1966/magpie-keenable
 ```
 
 ## 快速开始
@@ -48,10 +48,10 @@ magpie settings set searchFirst api
 
 ## 插件选项
 
-可在 Magpie 界面（**Plugins → Keenable Search → Options**）或通过命令行配置：
+可在 Magpie 界面（**Plugins → Keenable → Options**）或通过命令行配置：
 
 ```bash
-magpie plugin options magpie-keenable-search '{"mode":"pro","maxChars":50000,"title":"Magpie"}'
+magpie plugin options magpie-keenable '{"mode":"pro","maxChars":50000,"title":"Magpie"}'
 ```
 
 | 选项 | 类型 | 默认值 | 说明 |

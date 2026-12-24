@@ -32,8 +32,9 @@ test('package.json satisfies Magpie plugin catalog metadata rules and has zero d
   assert.equal(pkg.main, './index.mjs');
   assert.equal(pkg.exports?.['.'], './index.mjs');
 
+  assert.equal(pkg.name, 'magpie-keenable');
   assert.ok(pkg.magpie && typeof pkg.magpie === 'object');
-  assert.equal(pkg.magpie.name, 'Keenable Search');
+  assert.equal(pkg.magpie.name, 'Keenable');
   assert.equal(pkg.magpie.name.includes('\n'), false);
   assert.ok(Buffer.byteLength(pkg.magpie.name, 'utf8') <= 80);
 
