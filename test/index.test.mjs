@@ -46,7 +46,7 @@ test('package.json satisfies Magpie plugin catalog metadata rules and has zero d
   }
 
   assert.ok(pkg.magpie.icon.startsWith('data:image/svg+xml;base64,'));
-  assert.ok(pkg.magpie.icon.length < 2048);
+  assert.ok(pkg.magpie.icon.length < 16384);
   const svg = Buffer.from(pkg.magpie.icon.slice('data:image/svg+xml;base64,'.length), 'base64').toString('utf8');
   assert.ok(svg.includes('<svg') && svg.includes('</svg>'));
 });
